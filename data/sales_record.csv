@@ -1,0 +1,11 @@
+order_id,customer,city,product,price,quantity,date
+2001,Aman,Pune,Laptop,60000,1,2025-01-05
+2002,Rohit,Mumbai,Phone,25000,2,2025-01-06
+2003,Ananya,Bangalore,Tablet,22000,1,2025-01-07
+2004,Neha,Pune,Headphones,3000,3,2025-01-07
+2005,Arjun,Delhi,Monitor,15000,2,2025-01-08
+2006,Karan,Mumbai,Keyboard,1500,4,2025-01-09
+2007,Sara,Bangalore,Mouse,800,5,2025-01-10
+2008,Vikram,Delhi,Desk,12000,1,2025-01-11
+2009,Riya,Pune,Chair,7000,2,2025-01-11
+2010,Meera,Mumbai,Lamp,2000,3,2025-01-12
